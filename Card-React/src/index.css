@@ -1,0 +1,21 @@
+.card{
+  font-family:arial, sans-serif;
+  border: 1px solid hsla(0, 0%, 48%, 0.132);
+  max-width: 250px;
+  padding: 10px;
+  text-align: center;
+  border-radius: 10px;
+  box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.21);
+  display: inline-block;
+}
+.profile-image{
+  width: 100px;
+  border-radius: 6px;
+  margin-top: 10px;
+}
+.card-title{
+  margin-bottom: 2px;
+}
+.card-des{
+  margin-top: 0px;
+}
